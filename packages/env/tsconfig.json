@@ -1,0 +1,3 @@
+{
+  "extends": "@backendtest/config/tsconfig.base.json"
+}

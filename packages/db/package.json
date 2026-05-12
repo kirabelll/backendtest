@@ -1,0 +1,31 @@
+{
+  "name": "@backendtest/db",
+  "type": "module",
+  "exports": {
+    ".": {
+      "default": "./src/index.ts"
+    },
+    "./*": {
+      "default": "./src/*.ts"
+    }
+  },
+  "scripts": {
+    "db:start": "docker compose up -d",
+    "db:watch": "docker compose up",
+    "db:stop": "docker compose stop",
+    "db:down": "docker compose down"
+  },
+  "dependencies": {
+    "@backendtest/env": "workspace:*",
+    "dotenv": "catalog:",
+    "pg": "^8.20.0",
+    "reflect-metadata": "catalog:",
+    "typeorm": "^0.3.29",
+    "zod": "catalog:"
+  },
+  "devDependencies": {
+    "@backendtest/config": "workspace:*",
+    "@types/pg": "^8.20.0",
+    "typescript": "catalog:"
+  }
+}
